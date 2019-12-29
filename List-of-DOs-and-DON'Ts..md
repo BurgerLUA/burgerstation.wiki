@@ -1,4 +1,4 @@
-**DON'T add content incompatible with AGPL 3.0. **
+**DON'T add content incompatible with AGPL 3.0.**
 This coderbases uses AGPL 3.0 as a licence. Anything you add should be compatible with that.
 
 **DO credit coderbases/users when adding content that belongs to their servers.**
