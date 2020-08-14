@@ -20,20 +20,20 @@ Flags are bits that can be combined into one bit.
 ## Proc - Core
 
 ### `/atom/proc/click_on_object(var/mob/caller as mob,var/atom/object,location,control,params)`
-What this atom (src) should do when it clicks on another atom (object) by a mob (caller).
+What this atom (src) should do when it clicks on another atom (object) by a mob (caller). Return `TRUE` on success, `FALSE` on failure.
 
 ### `/atom/proc/clicked_on_by_object(var/mob/caller as mob,var/atom/object,location,control,params)`
-What this atom (src) should do when it's clicked on by another atom (object) by a mob(caller)
+What this atom (src) should do when it's clicked on by another atom (object) by a mob(caller). Return `TRUE` on success, `FALSE` on failure.
 
 ### `/atom/proc/click_self(var/mob/caller as mob,location,control,params)`
-What this atom (src) should do when it's activated in hands by a caller
+What this atom (src) should do when it's activated in hands by a mob (caller). Return `TRUE` on success, `FALSE` on failure.
 
 ## Proc - Helpers
 ### `/atom/proc/defer_click_on_object(location,control,params)`
 Returns the object it SHOULD click on when the src is clicked on, such as the top inventory object in an inventory. Should be used inside `defer_click_on_object` or `click_on_object`.
 
 ### `/client/proc/get_click_flags(aug,var/check_swap = FALSE)`
-Converts the client's params click into clickflags, which are altered by player preference. Returns one or more bitflags of `CLICK_RIGHT`, `CLICK_LEFT`, and `CLICK_MIDDLE`.
+Converts the client's params click into clickflags, which are altered by player preference. Returns one or more bitflags of `CLICK_RIGHT`, `CLICK_LEFT`, and `CLICK_MIDDLE`. 
 
 ## Defines
 ### `INTERACT_CHECK`
