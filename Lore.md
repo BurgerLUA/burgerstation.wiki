@@ -16,7 +16,7 @@ An extremely capitalistic bureaucratic megacorporation dedicated to bringing wea
 An organization of fanatical idealists with a vast array of political ideologies, infighting, and secrecy. There is only one thing everyone can agree with: Fuck NanoTrasen. Other than NanoTrasen, the Syndicate has no enemies and generally deemed unworthy of attention due to their generally small presence in the galaxy.
 
 **Stats:**
-* _Government: Kleptocracy
+* _Government: Kleptocracy_
 * _Currency: Telecrystals._
 * _Estimated Wealth: Unknown._
 
@@ -24,7 +24,7 @@ An organization of fanatical idealists with a vast array of political ideologies
 Highly libertarian warmongering collection of colonies spanning across parts the galaxy. They all hold shared ideals of freedom, democracy, and liberty and must spread these ideals throughout the universe at any cost. Despite having less available resources and manpower than most prominent groups, the Freedom Colonies tend to have an absurdly high military budget; perhaps the highest in the universe.
 
 **Stats:**
-* _Government: Confederate Republic
+* _Government: Confederate Republic_
 * _Currency: Bucks (Oil Standard)._
 * _Estimated Wealth: ~236 quadrillion barrels._
 
@@ -32,6 +32,6 @@ Highly libertarian warmongering collection of colonies spanning across parts the
 A collection of neo-communists and paleo-fascists, the Slav Federation is the largest collection of space colonies in the known galaxy in terms of mass of celestial bodies owned. A recent census reports that the Slav Federation is made up of 99.99% Slavs, and 0.01% Feds from the Freedom Colonies. On its spare time, the Federation likes to engage in Proxy wars with the Freedom Colonies as well as maintaining its superior nuclear energy and weapons programs.
 
 **Stats:**
-* _Government: Federal Oligarchy
+* _Government: Federal Oligarchy_
 * _Currency: Rubins (Telecrystal Standard)._
-* _Estimated Wealth: Yes._
+* _Estimated Wealth: Unknown._
